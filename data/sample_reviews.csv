@@ -1,0 +1,151 @@
+review_id,date,platform,rating,text
+R066,2026-09-02,Android,5,Recommendations are great for pop but useless for classical.
+R074,2026-09-02,iOS,5,Huge catalogue and the playlists are fun.
+R081,2026-09-02,iOS,3,Same ad five times in an hour. I'm about to uninstall.
+R024,2026-09-03,iOS,1,Keeps freezing when I switch to the car bluetooth.
+R085,2026-09-06,Android,1,The ads are louder than the music. Please fix the volume.
+R099,2026-09-06,Android,5,Huge catalogue and the playlists are fun.
+R062,2026-09-08,Android,1,Player stops after a few seconds and I have to restart the app.
+R065,2026-09-09,Android,2,Please let me download to the SD card.
+R107,2026-09-09,Android,3,"Way too many ads on the free plan, one after every two songs."
+R134,2026-09-09,Android,4,"Discover Weekly style recommendations are spot on, found so many new artists."
+R063,2026-09-10,Android,1,Premium price went up again and I got nothing new.
+R113,2026-09-10,Android,3,"Love the radio feature, it really gets my taste."
+R122,2026-09-10,Android,4,"Love the radio feature, it really gets my taste."
+R149,2026-09-10,iOS,2,Keeps freezing when I switch to the car bluetooth.
+R012,2026-09-11,iOS,1,The ads are louder than the music. Please fix the volume.
+R102,2026-09-11,iOS,1,Keeps freezing when I switch to the car bluetooth.
+R018,2026-09-12,Android,5,"Five stars, use it every day."
+R053,2026-09-12,Android,4,"Discover Weekly style recommendations are spot on, found so many new artists."
+R093,2026-09-12,iOS,3,"The new home screen is cluttered, I can't find my playlists."
+R057,2026-09-15,iOS,1,"Way too many ads on the free plan, one after every two songs."
+R126,2026-09-15,Android,2,The ads are louder than the music. Please fix the volume.
+R148,2026-09-16,iOS,3,The ads are louder than the music. Please fix the volume.
+R048,2026-09-19,Android,2,Dark mode looks great but the font is too small.
+R023,2026-09-20,Android,4,"Clean design, easy to use."
+R069,2026-09-21,Android,3,"The daily mix keeps playing the same ten songs, recommendations feel stale."
+R128,2026-09-21,iOS,2,"Ads interrupt in the middle of a song now, that's new and annoying."
+R005,2026-09-22,Android,3,"Love the radio feature, it really gets my taste."
+R020,2026-09-22,iOS,3,"The daily mix keeps playing the same ten songs, recommendations feel stale."
+R144,2026-09-22,Android,5,"Five stars, use it every day."
+R008,2026-09-26,Android,4,"Love the radio feature, it really gets my taste."
+R070,2026-09-26,Android,3,Family plan is good value but the setup is confusing.
+R079,2026-09-26,Android,3,The ads are louder than the music. Please fix the volume.
+R046,2026-09-28,Android,3,"Downloads disappear after a week offline, annoying on flights."
+R049,2026-09-29,Android,1,Too expensive for my country compared with other apps.
+R007,2026-10-01,Android,3,The ads are louder than the music. Please fix the volume.
+R037,2026-10-02,iOS,2,Premium price went up again and I got nothing new.
+R088,2026-10-02,iOS,3,"Clean design, easy to use."
+R026,2026-10-03,iOS,2,The ads are louder than the music. Please fix the volume.
+R109,2026-10-03,iOS,4,"The daily mix keeps playing the same ten songs, recommendations feel stale."
+R114,2026-10-03,Android,4,Downloading a playlist takes forever and fails halfway.
+R058,2026-10-04,Android,1,"Student discount is hard to find, almost signed up for another app."
+R064,2026-10-04,iOS,4,Offline mode works great on my commute.
+R059,2026-10-05,iOS,2,Family plan is good value but the setup is confusing.
+R067,2026-10-05,Android,2,"The new home screen is cluttered, I can't find my playlists."
+R086,2026-10-05,Android,1,Since the last update it crashes on launch.
+R136,2026-10-06,iOS,2,Why is the lyrics button hidden three menus deep?
+R098,2026-10-07,Android,4,"Clean design, easy to use."
+R145,2026-10-07,Android,4,"Love the radio feature, it really gets my taste."
+R040,2026-10-12,Android,4,Offline mode works great on my commute.
+R131,2026-10-13,iOS,2,Same ad five times in an hour. I'm about to uninstall.
+R054,2026-10-14,Android,2,Too expensive for my country compared with other apps.
+R073,2026-10-15,iOS,3,"Downloads disappear after a week offline, annoying on flights."
+R130,2026-10-15,Android,2,"Way too many ads on the free plan, one after every two songs."
+R089,2026-10-16,iOS,1,Same ad five times in an hour. I'm about to uninstall.
+R087,2026-10-17,Android,5,"Love the radio feature, it really gets my taste."
+R125,2026-10-17,iOS,3,Same ad five times in an hour. I'm about to uninstall.
+R135,2026-10-17,Android,2,"Way too many ads on the free plan, one after every two songs."
+R090,2026-10-19,iOS,4,"Love the radio feature, it really gets my taste."
+R123,2026-10-20,iOS,1,"Way too many ads on the free plan, one after every two songs."
+R044,2026-10-21,Android,2,Premium price went up again and I got nothing new.
+R094,2026-10-21,iOS,3,Why is the lyrics button hidden three menus deep?
+R132,2026-10-21,iOS,1,"Way too many ads on the free plan, one after every two songs."
+R019,2026-10-22,Android,2,Offline mode works great on my commute.
+R060,2026-10-22,iOS,4,Please let me download to the SD card.
+R080,2026-10-22,Android,3,"The daily mix keeps playing the same ten songs, recommendations feel stale."
+R129,2026-10-22,Android,1,Player stops after a few seconds and I have to restart the app.
+R146,2026-10-22,Android,3,"Love the radio feature, it really gets my taste."
+R052,2026-10-24,iOS,2,Same ad five times in an hour. I'm about to uninstall.
+R025,2026-10-26,iOS,1,"Way too many ads on the free plan, one after every two songs."
+R082,2026-10-26,iOS,1,"Way too many ads on the free plan, one after every two songs."
+R138,2026-10-26,Android,2,The ads are louder than the music. Please fix the volume.
+R011,2026-10-28,Android,2,Same ad five times in an hour. I'm about to uninstall.
+R043,2026-10-28,iOS,3,"The new home screen is cluttered, I can't find my playlists."
+R104,2026-10-28,Android,3,"Discover Weekly style recommendations are spot on, found so many new artists."
+R142,2026-10-28,Android,1,Same ad five times in an hour. I'm about to uninstall.
+R150,2026-10-28,Android,2,Player stops after a few seconds and I have to restart the app.
+R119,2026-10-30,Android,3,"The new home screen is cluttered, I can't find my playlists."
+R010,2026-10-31,Android,3,"Love the radio feature, it really gets my taste."
+R013,2026-10-31,iOS,4,"The daily mix keeps playing the same ten songs, recommendations feel stale."
+R034,2026-10-31,Android,3,"Way too many ads on the free plan, one after every two songs."
+R075,2026-10-31,iOS,3,"The new home screen is cluttered, I can't find my playlists."
+R121,2026-10-31,iOS,4,Recommendations are great for pop but useless for classical.
+R014,2026-11-01,Android,4,"The new home screen is cluttered, I can't find my playlists."
+R015,2026-11-01,Android,2,"Way too many ads on the free plan, one after every two songs."
+R017,2026-11-01,iOS,3,Downloading a playlist takes forever and fails halfway.
+R116,2026-11-01,iOS,2,Same ad five times in an hour. I'm about to uninstall.
+R147,2026-11-01,Android,3,"Ads interrupt in the middle of a song now, that's new and annoying."
+R050,2026-11-02,iOS,1,Keeps freezing when I switch to the car bluetooth.
+R106,2026-11-02,Android,1,Player stops after a few seconds and I have to restart the app.
+R143,2026-11-02,iOS,4,"Clean design, easy to use."
+R111,2026-11-03,Android,5,"Five stars, use it every day."
+R127,2026-11-03,Android,2,"Way too many ads on the free plan, one after every two songs."
+R030,2026-11-04,iOS,4,Offline mode works great on my commute.
+R042,2026-11-04,iOS,2,Keeps freezing when I switch to the car bluetooth.
+R072,2026-11-04,Android,1,Family plan is good value but the setup is confusing.
+R091,2026-11-04,Android,2,Offline mode works great on my commute.
+R092,2026-11-04,iOS,2,Why is the lyrics button hidden three menus deep?
+R056,2026-11-06,Android,4,"Discover Weekly style recommendations are spot on, found so many new artists."
+R002,2026-11-07,Android,1,"Way too many ads on the free plan, one after every two songs."
+R031,2026-11-07,Android,2,Please let me download to the SD card.
+R068,2026-11-07,Android,5,"Best music app I've used, sound quality is excellent."
+R071,2026-11-07,iOS,2,"Ads interrupt in the middle of a song now, that's new and annoying."
+R028,2026-11-09,Android,2,"The new home screen is cluttered, I can't find my playlists."
+R077,2026-11-09,Android,5,"Love the radio feature, it really gets my taste."
+R120,2026-11-10,iOS,3,"The new home screen is cluttered, I can't find my playlists."
+R035,2026-11-11,iOS,2,"Ads interrupt in the middle of a song now, that's new and annoying."
+R039,2026-11-11,iOS,1,Player stops after a few seconds and I have to restart the app.
+R124,2026-11-14,iOS,2,Downloading a playlist takes forever and fails halfway.
+R021,2026-11-15,Android,5,Huge catalogue and the playlists are fun.
+R022,2026-11-16,Android,3,Same ad five times in an hour. I'm about to uninstall.
+R084,2026-11-16,iOS,3,Family plan is good value but the setup is confusing.
+R115,2026-11-19,Android,1,Premium price went up again and I got nothing new.
+R095,2026-11-20,iOS,1,Keeps freezing when I switch to the car bluetooth.
+R105,2026-11-20,Android,4,Offline mode works great on my commute.
+R006,2026-11-21,iOS,5,"The daily mix keeps playing the same ten songs, recommendations feel stale."
+R103,2026-11-21,Android,1,Player stops after a few seconds and I have to restart the app.
+R137,2026-11-21,iOS,2,Downloading a playlist takes forever and fails halfway.
+R016,2026-11-24,iOS,2,Keeps freezing when I switch to the car bluetooth.
+R076,2026-11-24,Android,2,Player stops after a few seconds and I have to restart the app.
+R096,2026-11-24,Android,5,Recommendations are great for pop but useless for classical.
+R108,2026-11-24,Android,3,Recommendations are great for pop but useless for classical.
+R045,2026-11-25,iOS,2,App crashes every time I open my library on Android.
+R083,2026-11-25,Android,3,Same ad five times in an hour. I'm about to uninstall.
+R117,2026-11-26,iOS,4,"Clean design, easy to use."
+R118,2026-11-26,Android,2,Family plan is good value but the setup is confusing.
+R101,2026-11-27,Android,3,The ads are louder than the music. Please fix the volume.
+R112,2026-11-27,Android,1,"Student discount is hard to find, almost signed up for another app."
+R001,2026-11-28,iOS,1,Keeps freezing when I switch to the car bluetooth.
+R041,2026-11-28,Android,4,Recommendations are great for pop but useless for classical.
+R078,2026-11-28,iOS,1,Family plan is good value but the setup is confusing.
+R004,2026-11-29,Android,3,Same ad five times in an hour. I'm about to uninstall.
+R061,2026-11-29,Android,2,Why is the lyrics button hidden three menus deep?
+R100,2026-11-29,Android,1,"Way too many ads on the free plan, one after every two songs."
+R051,2026-11-30,Android,5,"Five stars, use it every day."
+R055,2026-11-30,iOS,2,Same ad five times in an hour. I'm about to uninstall.
+R141,2026-12-02,iOS,3,Recommendations are great for pop but useless for classical.
+R009,2026-12-03,iOS,1,Same ad five times in an hour. I'm about to uninstall.
+R110,2026-12-03,iOS,2,Please let me download to the SD card.
+R029,2026-12-04,Android,2,"Ads interrupt in the middle of a song now, that's new and annoying."
+R133,2026-12-04,Android,2,Same ad five times in an hour. I'm about to uninstall.
+R003,2026-12-07,Android,3,"Downloads disappear after a week offline, annoying on flights."
+R027,2026-12-07,Android,2,Since the last update it crashes on launch.
+R097,2026-12-07,Android,2,Keeps freezing when I switch to the car bluetooth.
+R140,2026-12-07,Android,2,Keeps freezing when I switch to the car bluetooth.
+R038,2026-12-08,iOS,5,Recommendations are great for pop but useless for classical.
+R139,2026-12-08,Android,2,App crashes every time I open my library on Android.
+R032,2026-12-09,iOS,5,"Discover Weekly style recommendations are spot on, found so many new artists."
+R033,2026-12-09,iOS,2,Offline mode works great on my commute.
+R047,2026-12-09,iOS,5,"Love the radio feature, it really gets my taste."
+R036,2026-12-10,iOS,3,"Way too many ads on the free plan, one after every two songs."

@@ -1,0 +1,85 @@
+# App Review Insights
+
+Turn app-store reviews into quantified themes and a RICE-prioritised backlog.
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-6%20passing-2EA44F?style=flat-square)
+
+![App Review Insights](docs/screenshot.png)
+
+## Overview
+
+Upload a CSV of app reviews. A language model groups them into themes a product team can act on and
+proposes one opportunity per theme. The application then measures each theme (volume, share, average
+rating, share of 1-2 star reviews, a representative quote) and ranks the opportunities with RICE.
+Effort is entered by the product team and the ranking updates immediately.
+
+## Methodology
+
+**The model classifies; the code calculates.** The model returns only which review IDs belong to
+which theme. Every figure shown is computed with pandas from those assignments, and IDs not present
+in the source data are discarded. Each number can therefore be traced back to individual reviews.
+
+| RICE factor | Source |
+|---|---|
+| Reach | Theme's share of reviews × monthly active users (user input) |
+| Impact | Average rating: ≤ 2.0 → 3, ≤ 3.0 → 2, ≤ 4.0 → 1, otherwise 0.25 |
+| Confidence | Sample size: ≥ 20 reviews → 100%, ≥ 10 → 80%, otherwise 50% |
+| Effort | Entered by the product team, in person-months |
+
+Effort cannot be inferred from customer feedback, so the tool does not estimate it.
+
+## How it works
+
+```mermaid
+flowchart LR
+    CSV[Reviews CSV] --> K{API key}
+    K -->|available| G[Gemini<br/>themes, review IDs,<br/>one opportunity per theme]
+    K -->|not available| R[Keyword rules]
+    G --> S[pandas<br/>volume, rating,<br/>representative quote]
+    R --> S
+    S --> P[RICE scoring]
+    E[Effort estimates] --> P
+    P --> B[Ranked backlog<br/>CSV export]
+```
+
+## Design decisions
+
+| Decision | Rationale |
+|---|---|
+| Classification by the model, measurement in code | Figures that can be defended in planning, and lower cost because the model returns IDs rather than prose. |
+| Representative quote from the lowest-rated review | Concrete customer language is more persuasive than an aggregate. |
+| Positive feedback grouped separately and excluded from the backlog | It is useful context but not work to schedule. |
+| Keyword-rule fallback | Works without an API key and provides a baseline to compare model output against. |
+
+## Data
+
+`data/sample_reviews.csv` contains 150 simulated reviews for *Cadence*, a fictional music streaming
+app also used in [Ask Cadence](https://github.com/AdityaDGDB/ask-cadence) and the
+[Power BI dashboard](https://github.com/AdityaDGDB/music-streaming-analytics). Regenerate it with
+`python scripts/make_sample.py`.
+
+Any CSV with a `text` column can be used; `rating` and `review_id` are optional.
+
+## Getting started
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+To enable model-based theming, add `GEMINI_API_KEY=...` to a `.env` file (excluded from Git) or
+enter a key in the sidebar.
+
+```bash
+python -m unittest discover tests
+```
+
+## Roadmap
+
+- Trend view: theme volume by release
+- Direct import from Google Play and the App Store
+- Export of top opportunities to Jira
