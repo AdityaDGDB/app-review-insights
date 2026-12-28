@@ -58,10 +58,8 @@ flowchart LR
 
 ## Data
 
-`data/sample_reviews.csv` contains 150 simulated reviews for *Cadence*, a fictional music streaming
-app also used in [Ask Cadence](https://github.com/AdityaDGDB/ask-cadence) and the
-[Power BI dashboard](https://github.com/AdityaDGDB/music-streaming-analytics). Regenerate it with
-`python scripts/make_sample.py`.
+`data/sample_reviews.csv` contains 150 simulated reviews for *Ladle*, a fictional food delivery
+app. Regenerate it with `python scripts/make_sample.py`.
 
 Any CSV with a `text` column can be used; `rating` and `review_id` are optional.
 

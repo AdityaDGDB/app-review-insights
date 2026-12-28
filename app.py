@@ -33,7 +33,7 @@ with st.container(border=True):
                                            help="Used for RICE reach: a theme's share of reviews multiplied by this number.")
 
 df = load(upload or SAMPLE)
-st.caption(f"Source: {upload.name if upload else 'sample dataset, 150 simulated reviews of a music streaming app'}")
+st.caption(f"Source: {upload.name if upload else 'sample dataset, 150 simulated reviews of a food delivery app'}")
 
 source = (upload.name if upload else "sample", bool(key))
 if st.session_state.get("source") != source:

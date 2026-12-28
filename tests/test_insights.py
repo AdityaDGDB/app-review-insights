@@ -18,14 +18,14 @@ class InsightsTests(unittest.TestCase):
         self.df = insights.load(SAMPLE)
 
     def test_load_fills_missing_columns(self):
-        df = insights.load(io.StringIO("text\nToo many ads\nLove it\n"))
+        df = insights.load(io.StringIO("text\nOrder was late\nLove it\n"))
         self.assertEqual(list(df["review_id"]), ["R001", "R002"])
         self.assertIn("rating", df.columns)
 
     def test_offline_themes_tag_every_review(self):
         themes, _ = insights.offline_themes(self.df)
         self.assertEqual(len(themes), len(self.df))
-        self.assertIn("Ads", set(themes))
+        self.assertIn("Late deliveries", set(themes))
 
     def test_counts_are_computed_not_generated(self):
         themes, _ = insights.offline_themes(self.df)

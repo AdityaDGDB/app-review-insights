@@ -7,20 +7,20 @@ import pandas as pd
 
 # Offline theming: first keyword match wins.
 KEYWORDS = {
-    "Ads": ["ad ", "ads", "advert"],
-    "Crashes & bugs": ["crash", "freez", "bug", "stops", "restart"],
-    "Recommendations": ["recommend", "mix", "radio", "discover", "taste"],
-    "Offline & downloads": ["offline", "download", "sd card"],
-    "Pricing": ["price", "expensive", "discount", "plan", "value"],
-    "Navigation & UI": ["home screen", "design", "button", "font", "dark mode", "find my", "menu"],
+    "Late deliveries": ["late", "cold", " eta ", "waiting for a rider", "courier map"],
+    "Crashes & bugs": ["crash", "freez", "bug", "stuck", "restart"],
+    "Missing or wrong items": ["missing", "wrong", "forgot", "spilled"],
+    "Refunds & support": ["refund", "support"],
+    "Fees & pricing": ["fee", "pricing", "price", "membership", "promo"],
+    "Navigation & UI": ["home screen", "design", "filter", "menus", "search"],
 }
 OFFLINE_OPPORTUNITY = {
-    "Ads": "Cap ad frequency and normalise ad loudness on the free plan",
+    "Late deliveries": "Add rider capacity at peak hours and show honest, stable ETAs",
     "Crashes & bugs": "Stability sprint: fix the top crash signatures from the last release",
-    "Recommendations": "Add variety controls to daily mixes and improve niche genres",
-    "Offline & downloads": "Keep downloads valid longer and resume failed downloads",
-    "Pricing": "Surface student and regional pricing at the paywall",
-    "Navigation & UI": "Simplify the home screen and pin the user's playlists",
+    "Missing or wrong items": "Add a restaurant checklist and sealed bags before handover",
+    "Refunds & support": "Offer one-tap refunds to the original card for missing items",
+    "Fees & pricing": "Show the full price including fees before checkout",
+    "Navigation & UI": "Simplify the home screen and pin favourite restaurants",
     "Other": "Positive feedback; no action required",
 }
 
