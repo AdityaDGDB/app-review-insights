@@ -72,12 +72,29 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-To enable model-based theming, add `GEMINI_API_KEY=...` to a `.env` file (excluded from Git) or
-enter a key in the sidebar.
+Without a key, themes come from keyword rules. To enable model-based theming, set
+`GEMINI_API_KEY` (see below).
 
 ```bash
 python -m unittest discover tests
 ```
+
+## Deploy on Streamlit Community Cloud
+
+1. Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub and choose **Create app**.
+2. Pick this repository, branch `main` and main file `app.py`.
+3. Open **Advanced settings > Secrets** and paste your key (the format is in
+   `.streamlit/secrets.toml.example`):
+
+   ```toml
+   GEMINI_API_KEY = "your-key"
+   ```
+
+4. Deploy. Visitors never see or enter the key; the sidebar shows **AI mode** when it is set
+   and **Demo mode** when it is not. To change the key later, edit it under the app's
+   **Settings > Secrets**.
+
+Locally, put the same line in `.streamlit/secrets.toml` or a `.env` file; both are excluded from Git.
 
 ## Roadmap
 

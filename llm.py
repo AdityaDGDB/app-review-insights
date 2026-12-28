@@ -9,7 +9,15 @@ _KEY = re.compile(r"""^\s*(?:export\s+)?(?:GEMINI|GOOGLE)_API_KEY\s*[=:]\s*["']?
 
 
 def find_key() -> str | None:
-    """GEMINI_API_KEY from the environment, else from a git-ignored .env next to this file."""
+    """GEMINI_API_KEY from Streamlit secrets (Streamlit Cloud), the environment, or a
+    git-ignored .env next to this file. Visitors never type a key."""
+    try:
+        import streamlit as st
+        key = st.secrets.get("GEMINI_API_KEY") or st.secrets.get("GOOGLE_API_KEY")
+        if key:
+            return str(key)
+    except Exception:  # no secrets file, or not running inside Streamlit
+        pass
     key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
     if key:
         return key

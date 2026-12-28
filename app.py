@@ -8,27 +8,29 @@ import ui
 from llm import MODEL, find_key
 from insights import ai_themes, backlog, load, offline_themes, rank, summarize
 
-ui.setup("App Review Insights", ":material/insights:")
+ui.setup("App Review Insights", ":material/insights:", accent="orange")
 SAMPLE = Path(__file__).parent / "data" / "sample_reviews.csv"
+key = find_key()
 
 with st.sidebar:
-    ui.brand("App Review Insights", "Customer feedback to a prioritised backlog")
-    ui.label("Model")
-    key = st.text_input("Gemini API key", type="password", label_visibility="collapsed",
-                        placeholder="Gemini API key (optional)",
-                        help="Without a key, themes come from keyword rules.") or find_key()
-    st.html(ui.tag(f"Gemini · {MODEL}", "accent") if key else ui.tag("Offline keyword rules", "secondary"))
-    ui.label("Data")
-    upload = st.file_uploader("Reviews CSV", type="csv", help="Columns: text (required), rating, review_id, date")
-    monthly_users = st.number_input("Monthly active users", 1_000, 100_000_000, 500_000, step=50_000,
-                                    help="Used for RICE reach: a theme's share of reviews multiplied by this number.")
-    ui.label("Methodology")
+    ui.brand("App Review Insights", "Customer feedback to a prioritised backlog", icon="insights")
+    ui.label("Status")
+    ui.ai_status(bool(key), MODEL, "Themes come from keyword rules, no API key configured.")
+    ui.label("How the numbers work")
     st.html("<div class='ui-muted'>The model only assigns reviews to themes. Counts, ratings, reach and RICE "
             "scores are calculated in code from those assignments, so every figure is traceable to source reviews.</div>")
 
 ui.header("Product toolkit", "App Review Insights",
           "Group app-store reviews into actionable themes, quantify each one, and rank the resulting opportunities "
-          "with RICE. Effort estimates stay with the product team.")
+          "with RICE. Effort estimates stay with the product team.",
+          icon="insights", tags=[("Theme detection", "accent"), ("RICE ranking", "accent"), ("CSV export", "accent")])
+
+ui.step(1, "Choose the reviews", "The sample loads automatically; upload a CSV to use your own")
+with st.container(border=True):
+    up_col, users_col = st.columns([3, 2], gap="medium")
+    upload = up_col.file_uploader("Reviews CSV", type="csv", help="Columns: text (required), rating, review_id, date")
+    monthly_users = users_col.number_input("Monthly active users", 1_000, 100_000_000, 500_000, step=50_000,
+                                           help="Used for RICE reach: a theme's share of reviews multiplied by this number.")
 
 df = load(upload or SAMPLE)
 st.caption(f"Source: {upload.name if upload else 'sample dataset, 150 simulated reviews of a music streaming app'}")
@@ -46,19 +48,20 @@ if st.session_state.get("source") != source:
 summary = summarize(df, st.session_state.themes)
 top_theme = summary.iloc[0]
 
+ui.step(2, "Review the themes")
 avg = summary["avg_rating"].mul(summary["reviews"]).sum() / summary["reviews"].sum()
 ui.metrics([
-    ("Reviews analysed", f"{len(df):,}", "Sample dataset" if not upload else upload.name),
-    ("Themes", str(len(summary)), "Assigned by " + ("Gemini" if key else "keyword rules")),
-    ("Average rating", f"{avg:.1f} / 5", f"{summary['negative'].mul(summary['reviews']).sum() / summary['reviews'].sum():.0%} of reviews are 1-2 stars"),
-    ("Largest theme", str(top_theme["theme"]), f"{top_theme['share']:.0%} of reviews"),
-], key="kpi")
+    ("Reviews analysed", f"{len(df):,}", "Sample dataset" if not upload else upload.name, "reviews"),
+    ("Themes", str(len(summary)), "Assigned by " + ("Gemini" if key else "keyword rules"), "category"),
+    ("Average rating", f"{avg:.1f} / 5", f"{summary['negative'].mul(summary['reviews']).sum() / summary['reviews'].sum():.0%} of reviews are 1-2 stars", "star"),
+    ("Largest theme", str(top_theme["theme"]), f"{top_theme['share']:.0%} of reviews", "trending_up"),
+])
 
-ui.section("Themes", "Red bars: average rating below 2.5")
+ui.section("Themes", "Red bars: average rating below 2.5", icon="bar_chart")
 chart = alt.Chart(summary).mark_bar(cornerRadiusEnd=3, height=18).encode(
     x=alt.X("reviews:Q", title="Reviews", axis=alt.Axis(grid=True, gridColor="#F4F4F5", tickMinStep=5)),
     y=alt.Y("theme:N", sort="-x", title=None, axis=alt.Axis(labelLimit=200)),
-    color=alt.condition("datum.avg_rating < 2.5", alt.value(ui.RED), alt.value(ui.ACCENT)),
+    color=alt.condition("datum.avg_rating < 2.5", alt.value(ui.RED), alt.value(ui.PALETTES["indigo"][2])),
     tooltip=["theme", "reviews", alt.Tooltip("avg_rating:Q", format=".1f"), alt.Tooltip("negative:Q", format=".0%", title="1-2 star share")],
 ).properties(height=40 * len(summary)).configure_view(stroke=None).configure_axis(labelFont="Geist", titleFont="Geist", labelColor="#52525B", titleColor="#71717A", domainColor=ui.BORDER, tickColor=ui.BORDER)
 with st.container(border=True):
@@ -76,7 +79,7 @@ st.dataframe(
     },
 )
 
-ui.section("Prioritised backlog", "Enter effort in person-months; the ranking updates")
+ui.step(3, "Prioritise the backlog", "Enter effort in person-months; the ranking updates")
 st.caption("Reach, impact and confidence are derived from the reviews.")
 plan = backlog(summary, st.session_state.opportunity, monthly_users)
 with st.container():

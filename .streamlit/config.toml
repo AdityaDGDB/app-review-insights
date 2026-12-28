@@ -1,13 +1,13 @@
-# shadcn/ui "zinc" theme, shared by all portfolio apps.
+# shadcn/ui "zinc" theme shared by the portfolio apps; only the accent differs.
 [theme]
 base = "light"
 font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"
 codeFont = "'Geist Mono':https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap"
-primaryColor = "#18181B"
+primaryColor = "#EA580C"
 backgroundColor = "#FAFAFA"
 secondaryBackgroundColor = "#F4F4F5"
 textColor = "#09090B"
-linkColor = "#4F46E5"
+linkColor = "#EA580C"
 borderColor = "#E4E4E7"
 showWidgetBorder = true
 baseRadius = "10px"
@@ -16,7 +16,7 @@ baseFontSize = 15
 headingFontWeights = [700, 600, 600, 600, 600, 600]
 codeBackgroundColor = "#F4F4F5"
 dataframeHeaderBackgroundColor = "#F4F4F5"
-chartCategoricalColors = ["#4F46E5", "#0EA5E9", "#14B8A6", "#F59E0B", "#E11D48", "#71717A"]
+chartCategoricalColors = ["#4F46E5", "#0D9488", "#D97706", "#E11D48", "#0284C7", "#7C3AED"]
 
 [theme.sidebar]
 backgroundColor = "#FFFFFF"
