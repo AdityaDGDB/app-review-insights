@@ -56,7 +56,7 @@ class InsightsTests(unittest.TestCase):
         at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30)
         at.run()
         self.assertFalse(at.exception)
-        self.assertTrue(any("Reviews analysed" in m.label for m in at.metric))
+        self.assertTrue(any("Themes" in h.proto.body for h in at.get("html")))  # metric cards are shadcn components
 
 
 if __name__ == "__main__":

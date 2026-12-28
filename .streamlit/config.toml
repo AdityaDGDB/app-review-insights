@@ -1,10 +1,30 @@
+# shadcn/ui "zinc" theme, shared by all portfolio apps.
 [theme]
 base = "light"
-primaryColor = "#2F54EB"
+font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"
+codeFont = "'Geist Mono':https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap"
+primaryColor = "#18181B"
+backgroundColor = "#FAFAFA"
+secondaryBackgroundColor = "#F4F4F5"
+textColor = "#09090B"
+linkColor = "#4F46E5"
+borderColor = "#E4E4E7"
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+baseFontSize = 15
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+codeBackgroundColor = "#F4F4F5"
+dataframeHeaderBackgroundColor = "#F4F4F5"
+chartCategoricalColors = ["#4F46E5", "#0EA5E9", "#14B8A6", "#F59E0B", "#E11D48", "#71717A"]
+
+[theme.sidebar]
 backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F1F5F9"
-textColor = "#0F172A"
-baseRadius = "medium"
+secondaryBackgroundColor = "#F4F4F5"
+borderColor = "#E4E4E7"
 
 [client]
 toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
